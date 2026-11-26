@@ -3,20 +3,20 @@
 export const digits2 = (number: number) => number < 10 ? '0' + number : '' + number
 export const astroBuildTimeConstants = {
   internal: {
-    epoch: 1793044036,
-    seconds: 16,
-    minutes: 47,
-    hours: 20,
+    epoch: 1795718045,
+    seconds: 4,
+    minutes: 34,
+    hours: 19,
     fullYear: 2026,
-    month: 10,
+    month: 11,
     date: 26,
-    iso: "2026-10-26T19:47:16.468Z",
+    iso: "2026-11-26T18:34:04.560Z",
   },
   custom: {
     "version": {
       "flag": "1.0.0",
       "splide": "2.1.1",
-      "swiper": "2.11.0",
+      "swiper": "2.12.0",
       "lightgallery": "3.0.1",
       "leaflet": "1.11.0",
       "webtools": "1.2.0",
