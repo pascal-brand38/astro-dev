@@ -39,8 +39,8 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1
       astro-swiper:
-        specifier: ^2.12.0
-        version: 2.12.0
+        specifier: 2.13.0
+        version: 2.13.0
       astro-webtools:
         specifier: ^1.2.0
         version: 1.2.0
@@ -1042,8 +1042,8 @@ packages:
   astro-splide@2.1.1:
     resolution: {integrity: sha512-xUOR2vee0J61Ur7ZwtcyY5uzzic18gXVuZImvNuQFeLqyoZoEHPnRDp/8SKKBz6eOg/S715DRG2B6EsbidA3YA==}
 
-  astro-swiper@2.12.0:
-    resolution: {integrity: sha512-8mJWZNWLLwRJMx60XFrOn16FuuDa3BjcCe9f05l+lKwpBA/VwQ6ll2cqgfnBmyQJGvHr0479r/iO0UKaNZAEhg==}
+  astro-swiper@2.13.0:
+    resolution: {integrity: sha512-lA8/XYUqIxh3AVpLsh290xLo2OVsergxsw3OwbLiGolM+5xG5PUB/lyrPhcumzIq0RPbjel7weoKHDU3ae4c8A==}
     engines: {node: '>=18', npm: '>=9.6.5', pnpm: '>=7.1.0'}
 
   astro-webtools@1.2.0:
@@ -2138,8 +2138,8 @@ packages:
     engines: {node: '>=16'}
     hasBin: true
 
-  swiper@14.4.0:
-    resolution: {integrity: sha512-6axnAuBsttFJe0gwsM5tT203/Bts0vcI+FwIX6dqFE4pUFVW6qrdRprNFQVxOYMW7V0S6A/KIqJ6JaPpNN2MCw==}
+  swiper@14.5.0:
+    resolution: {integrity: sha512-d4fR/Dj27KfLksSpz9/Ji2PdZJZZPTLBP83vZGHfJEDuWBt8EPXMpy9aM7KEEE+oSWR7T2i7lfrgJMdaox8WSg==}
     engines: {node: '>= 4.7.0'}
 
   sync-child-process@1.0.2:
@@ -3394,9 +3394,9 @@ snapshots:
     dependencies:
       '@splidejs/splide': 4.1.4
 
-  astro-swiper@2.12.0:
+  astro-swiper@2.13.0:
     dependencies:
-      swiper: 14.4.0
+      swiper: 14.5.0
 
   astro-webtools@1.2.0:
     dependencies:
@@ -5093,7 +5093,7 @@ snapshots:
       picocolors: 1.1.1
       sax: 1.6.0
 
-  swiper@14.4.0: {}
+  swiper@14.5.0: {}
 
   sync-child-process@1.0.2:
     dependencies:
